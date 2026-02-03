@@ -7,7 +7,7 @@
 
 #define VDP_MODE1 0x0
 #define VDP_MODE2 0x1
-#define VDP_BGCOL 0x8
+#define VDP_BGCOL 0x7
 #define VDP_INCR  0xF
 
 #define VDP_DMA_LEN_LO 0x13

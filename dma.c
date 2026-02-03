@@ -2,7 +2,7 @@
 #include <stdint.h>
 #include "regs.h"
 
-void dma_to_cram(void *pal, size_t len)
+void dma_to_cram(const void *pal, size_t len)
 {
 	unsigned char lo, md, hi;
 
